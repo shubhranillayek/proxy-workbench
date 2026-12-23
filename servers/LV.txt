@@ -1,0 +1,2 @@
+# signed 1 servers/LV.txt 2026-12-23T23:11:21Z 50 60fab75eedd0972f54101ed73c938503 5CtAnzTNltMdFDez3QHGV5FGXoTB+/ZuUT3XcjMB5KMSUJ2YsSG1denpwbsCCgFhfbyuiuBKp62iz+VP8LBkBQ==
+vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?encryption=none&type=xhttp&mode=auto&security=reality&sni=www.samsung.com&fp=firefox&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20587%20ms%20%C2%B7%207%20Mbps

@@ -1,0 +1,2 @@
+# signed 1 servers/AM.txt 2026-12-23T23:11:21Z 50 0bb7b64ad75ffb4fbf69720fe6372e22 YNu3bu/q5G61RRsj0cxnLH9HbFn9uHyJ2aev7OOTfyeJ67ag52hjPl+z8TIOdvvKbyypt2sqmI6tki3oaBXlCw==
+vless://3d264d66-e9fb-4583-b75e-c031202e9600@88.218.92.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=armenian-dream.justext.space&fp=firefox&pbk=AH8E2UtnifgXcpkqC9P9UZ6lOLMwl4KBetLjS4dp1wc&sid=03a55323#%F0%9F%87%A6%F0%9F%87%B2%20Armenia%203665%20ms

@@ -1,0 +1,4 @@
+# signed 1 servers/AE.txt 2026-12-23T23:11:21Z 50 ba2ce7efb31b6c446730781b01420c7c MkXAlaRHayjDs7OoTeE2+gYfgwhU0OPK0xCVesUHJlva0mSrgPSp3g+bwwLnuo+f8opTLYxzW/g86Y+UQaS+Aw==
+trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1&utls=0#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%201337%20ms%20%C2%B7%204.7%20Mbps
+trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?type=tcp&security=tls&sni=www.biliimg.com&fp=chrome&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%201352%20ms%20%C2%B7%204.7%20Mbps
+trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?type=tcp&security=tls&fp=chrome&allowInsecure=1#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%201358%20ms%20%C2%B7%204.7%20Mbps

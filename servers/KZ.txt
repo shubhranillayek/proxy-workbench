@@ -1,0 +1,2 @@
+# signed 1 servers/KZ.txt 2026-12-23T23:11:21Z 50 c162fda3b61ca790447569c609646ce7 zX/g7ihX9UDgV0s/BSY9bxUd9CvbaW2otTJ7XkDwD+LALLZk3B/HyQ2oyVEHMFGpAGQ+GZ09KSWQtLliSkCmDg==
+vless://4c018719-1e11-4611-85e2-be014c49c0e1@94.183.203.83:28444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU&sid=373928dc545b3236#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%201320%20ms%20%C2%B7%207.5%20Mbps
